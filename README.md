@@ -15,7 +15,8 @@
 
 ## 📂 Projects and Portfolio
 
-### Project 1:https://github.com/ckaltenbach904/docker-swarm-voting-app.git
+### Project 1: Voting Application (cats vs dogs) with Docker Swarm
+- https://github.com/ckaltenbach904/docker-swarm-voting-app.git
 - A multi-service voting application is deployed as one Docker Swarm stack on a Hetzner Cloud VPS (manager node), with overlay networks, a persistent volume, replicated services and the Docker Visualizer for monitoring.
 - Security note: the server's IP address, host names and the Swarm join token are replaced with placeholders (<SERVER-IP>, vps-node) in this repository, the documents and the screenshots.
   
