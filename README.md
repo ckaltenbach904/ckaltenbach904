@@ -24,7 +24,12 @@
 - Technologies: HTML, CSS, JavaScript.
 - Secure Website by adding secure headers ( for netlify & local testing )
 
-### Project 3: React Apps (frontend) with Weather + Time + Menu Nav
+### Project 3: Configuration Management with Ansible and Terraform
+- https://github.com/ckaltenbach904/html_demo_site-main.git
+- An Ansible playbook deploys a static web application (DigitalOcean's open-source demo site) to a remote Nginx server on a Hetzner Cloud VPS (Ubuntu).
+- For security, the server IP, host names and personal details are replaced with placeholders (<SERVER-IP>, user@laptop).
+
+### Project 4: React Apps (frontend) with Weather + Time + Menu Nav
 - https://menu-weather1.netlify.app/
 - Description: A sleek and modern multi-page website for a small imbiss
 - 
