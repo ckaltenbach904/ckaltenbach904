@@ -14,22 +14,27 @@
 - **I am certified ( CCNA, AWS Solutions Architect, CompTIA Linux+, Microsoft Azure, Kubernetes KCA and KCS )
 
 ## 📂 Projects and Portfolio
-### Project 1: [Interactive Web App](/)
+
+### Project 1:https://github.com/ckaltenbach904/docker-swarm-voting-app.git
+- A multi-service voting application is deployed as one Docker Swarm stack on a Hetzner Cloud VPS (manager node), with overlay networks, a persistent volume, replicated services and the Docker Visualizer for monitoring.
+- Security note: the server's IP address, host names and the Swarm join token are replaced with placeholders (<SERVER-IP>, vps-node) in this repository, the documents and the screenshots.
+  
+### Project 2: [Interactive Web App](/)
 - Description: A responsive and interactive web application for managing personal tasks.
 - Technologies: React, Node.js, MongoDB.
 
-### Project 2: [One-Page Website](https://github.com/ckaltenbach904/nang_thai)
+### Project 3: [One-Page Website](https://github.com/ckaltenbach904/nang_thai)
 - https://nangthaimassage-nauheim.com/
 - Description: A sleek and modern one-page website for a local business.
 - Technologies: HTML, CSS, JavaScript.
 - Secure Website by adding secure headers ( for netlify & local testing )
 
-### Project 3: Configuration Management with Ansible and Terraform
+### Project 4: Configuration Management with Ansible and Terraform
 - https://github.com/ckaltenbach904/html_demo_site-main.git
 - An Ansible playbook deploys a static web application (DigitalOcean's open-source demo site) to a remote Nginx server on a Hetzner Cloud VPS (Ubuntu).
 - For security, the server IP, host names and personal details are replaced with placeholders (<SERVER-IP>, user@laptop).
 
-### Project 4: React Apps (frontend) with Weather + Time + Menu Nav
+### Project 5: React Apps (frontend) with Weather + Time + Menu Nav
 - https://menu-weather1.netlify.app/
 - Description: A sleek and modern multi-page website for a small imbiss
 - 
