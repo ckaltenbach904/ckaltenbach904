@@ -15,30 +15,37 @@
 
 ## 📂 Projects and Portfolio
 
-### Project 1: Voting Application (cats vs dogs) with Docker Swarm
+### Project 1: Deploy an Application Using the Kubernetes Dashboard
+- A multi-tier WordPress + MySQL application is deployed on a single-node kubeadm cluster (Hetzner Cloud, Ubuntu), with a dedicated namespace, resource quotas, role-based access, NFS-backed persistent volumes, a Secret, a ConfigMap and the Kubernetes Dashboard.
+- instead of using AWS or setting up EC2 instances, I use Hetzner VPS due to setup easiness ( VPC, Subnets, Security Group, Gateway etc )
+- 🔒 I care about security: no secrets, keys or tokens in my repos
+- ⚠️ Security note: kubeconfig files are stored in this repository or shown in the screenshots. The real MySQL Secret is created     with kubectl create secret and       is never committed. The lab server has been deleted.
+- 🛡️ Servers are firewalled, dashboards only via SSH tunnel
+  
+### Project 2: Voting Application (cats vs dogs) with Docker Swarm
 - https://github.com/ckaltenbach904/docker-swarm-voting-app.git
 - A multi-service voting application is deployed as one Docker Swarm stack on a Hetzner Cloud VPS (manager node), with overlay networks, a persistent volume, replicated services and the Docker Visualizer for monitoring.
-- Security note: the server's IP address, host names and the Swarm join token are replaced with placeholders (<SERVER-IP>, vps-node) in this repository, the documents and the screenshots.
+- ⚠️ Security note: the server's IP address, host names and the Swarm join token are replaced with placeholders (<SERVER-IP>, vps-node) in this repository, the documents and the screenshots.
   
-### Project 2: [Interactive Web App](/)
+### Project 3: [Interactive Web App](/)
 - Description: A responsive and interactive web application for managing personal tasks.
 - Technologies: React, Node.js, MongoDB.
 
-### Project 3: [One-Page Website](https://github.com/ckaltenbach904/nang_thai)
-- https://nangthaimassage-nauheim.com/
+### Project 4: [One-Page Website](https://github.com/ckaltenbach904/nang_thai)
+- https://nangthaimassage-nauheim.de/
 - Description: A sleek and modern one-page website for a local business.
 - Technologies: HTML, CSS, JavaScript.
 - Secure Website by adding secure headers ( for netlify & local testing )
 
-### Project 4: Configuration Management with Ansible and Terraform
+### Project 5: Configuration Management with Ansible and Terraform
 - https://github.com/ckaltenbach904/html_demo_site-main.git
 - An Ansible playbook deploys a static web application (DigitalOcean's open-source demo site) to a remote Nginx server on a Hetzner Cloud VPS (Ubuntu).
 - For security, the server IP, host names and personal details are replaced with placeholders (<SERVER-IP>, user@laptop).
 
-### Project 5: React Apps (frontend) with Weather + Time + Menu Nav
+### Project 6: React Apps (frontend) with Weather + Time + Menu Nav
 - https://menu-weather1.netlify.app/
 - Description: A sleek and modern multi-page website for a small imbiss
-- 
+  
 ## 📢 Contact
 Feel free to contact me via [LinkedIn](https://www.linkedin.com/in/catharina-kaltenbach) for any inquiries or collaborations.
 
