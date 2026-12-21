@@ -16,6 +16,7 @@
 ## 📂 Projects and Portfolio
 
 ### Project 1: Deploy an Application Using the Kubernetes Dashboard
+- https://github.com/ckaltenbach904/k8s-wordpress-mysql-dashboard.git
 - A multi-tier WordPress + MySQL application is deployed on a single-node kubeadm cluster (Hetzner Cloud, Ubuntu), with a dedicated namespace, resource quotas, role-based access, NFS-backed persistent volumes, a Secret, a ConfigMap and the Kubernetes Dashboard.
 - instead of using AWS or setting up EC2 instances, I use Hetzner VPS due to setup easiness ( VPC, Subnets, Security Group, Gateway etc )
 - 🔒 I care about security: no secrets, keys or tokens in my repos
