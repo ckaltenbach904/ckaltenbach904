@@ -28,6 +28,7 @@
 - ⚠️ Security note: the server's IP address, host names and the Swarm join token are replaced with placeholders (<SERVER-IP>, vps-node) in this repository, the documents and the screenshots.
 
 ### Project 3: Application Metrics Monitoring – Java + Prometheus + Grafana
+- https://github.com/ckaltenbach904/monitoring-prometheus-grafana-java.git
 - A Java (Spring Boot) book API publishes custom metrics with Micrometer. Prometheus scrapes them, and a Grafana dashboard shows API requests, response times and stock levels in real time. Everything runs with Docker Compose on a Hetzner Cloud VPS.
 - 🔒 Security note: the server's IP address, host and firewall names and the Grafana admin password are not included in this repository, the documents or the screenshots. Placeholders such as <SERVER-IP> and vps-node are used instead. The real password lives only in a .env file on the server, which is excluded by .gitignore.
 
