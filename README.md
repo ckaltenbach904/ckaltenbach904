@@ -26,23 +26,27 @@
 - https://github.com/ckaltenbach904/docker-swarm-voting-app.git
 - A multi-service voting application is deployed as one Docker Swarm stack on a Hetzner Cloud VPS (manager node), with overlay networks, a persistent volume, replicated services and the Docker Visualizer for monitoring.
 - ⚠️ Security note: the server's IP address, host names and the Swarm join token are replaced with placeholders (<SERVER-IP>, vps-node) in this repository, the documents and the screenshots.
-  
-### Project 3: [Interactive Web App](/)
+
+### Project 3: Application Metrics Monitoring – Java + Prometheus + Grafana
+- A Java (Spring Boot) book API publishes custom metrics with Micrometer. Prometheus scrapes them, and a Grafana dashboard shows API requests, response times and stock levels in real time. Everything runs with Docker Compose on a Hetzner Cloud VPS.
+- 🔒 Security note: the server's IP address, host and firewall names and the Grafana admin password are not included in this repository, the documents or the screenshots. Placeholders such as <SERVER-IP> and vps-node are used instead. The real password lives only in a .env file on the server, which is excluded by .gitignore.
+
+### Project 4: [Interactive Web App](/)
 - Description: A responsive and interactive web application for managing personal tasks.
 - Technologies: React, Node.js, MongoDB.
 
-### Project 4: [One-Page Website](https://github.com/ckaltenbach904/nang_thai)
+### Project 5: [One-Page Website](https://github.com/ckaltenbach904/nang_thai)
 - https://nangthaimassage-nauheim.de/
 - Description: A sleek and modern one-page website for a local business.
 - Technologies: HTML, CSS, JavaScript.
 - Secure Website by adding secure headers ( for netlify & local testing )
 
-### Project 5: Configuration Management with Ansible and Terraform
+### Project 6: Configuration Management with Ansible and Terraform
 - https://github.com/ckaltenbach904/html_demo_site-main.git
 - An Ansible playbook deploys a static web application (DigitalOcean's open-source demo site) to a remote Nginx server on a Hetzner Cloud VPS (Ubuntu).
 - For security, the server IP, host names and personal details are replaced with placeholders (<SERVER-IP>, user@laptop).
 
-### Project 6: React Apps (frontend) with Weather + Time + Menu Nav
+### Project 7: React Apps (frontend) with Weather + Time + Menu Nav
 - https://menu-weather1.netlify.app/
 - Description: A sleek and modern multi-page website for a small imbiss
   
